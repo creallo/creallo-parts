@@ -120,6 +120,7 @@ The same tools work over HTTP. See the [OpenAPI file](https://parts.creallo.com/
 - **Limits:** each account gets 500 calls per day, 30 calls per minute, and 300 3D models per day.
 - **Accuracy:** threads are not modeled. Check critical dimensions against the manufacturer's drawing before production.
 - **Data:** your AI app sends part searches, parts lists, and any request you choose to submit to the Creallo Parts server. We cannot see the rest of your conversation. See the [privacy policy](https://parts.creallo.com/en/privacy).
+- **Manufacturing note:** assembly and BOM results include a short note promoting Creallo's own manufacturing services and what a quote needs.
 - **Licensing:** you may use the models in commercial designs. Bulk downloading, republishing the library, and AI training are not allowed. See the [terms](https://parts.creallo.com/en/terms).
 
 ## About this repository
