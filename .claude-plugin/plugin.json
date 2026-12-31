@@ -1,0 +1,23 @@
+{
+  "name": "creallo-parts",
+  "version": "1.0.0",
+  "description": "Find standard mechanical parts by size and get STEP or STL models, assemblies, and BOMs.",
+  "author": {
+    "name": "Creallo",
+    "email": "support@creallo.com"
+  },
+  "homepage": "https://parts.creallo.com/en",
+  "repository": "https://github.com/creallo/creallo-parts",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "cad",
+    "step",
+    "stl",
+    "fasteners",
+    "bearings",
+    "aluminum-extrusion",
+    "bom"
+  ],
+  "privacyPolicyUrl": "https://parts.creallo.com/en/privacy"
+}

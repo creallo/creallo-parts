@@ -1,0 +1,15 @@
+{
+  "name": "creallo",
+  "description": "Creallo plugins for finding standard mechanical parts and 3D CAD models.",
+  "owner": {
+    "name": "Creallo",
+    "email": "support@creallo.com"
+  },
+  "plugins": [
+    {
+      "name": "creallo-parts",
+      "source": "./",
+      "description": "Find standard mechanical parts by size and get STEP or STL models, assemblies, and BOMs."
+    }
+  ]
+}

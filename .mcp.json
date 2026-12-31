@@ -1,0 +1,3 @@
+{
+  "mcpServers": { "creallo-parts": { "type": "http", "url": "https://parts.creallo.com/mcp" } }
+}
