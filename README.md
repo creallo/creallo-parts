@@ -115,14 +115,19 @@ The plugin also includes an [agent skill](skills/creallo-parts/SKILL.md) that te
 
 The same tools work over HTTP. See the [OpenAPI file](https://parts.creallo.com/openapi.json) and the [developer guide](https://parts.creallo.com/en/developers).
 
-## Limits and licensing
+## Limits, data, and licensing
 
 - **Limits:** each account gets 500 calls per day, 30 calls per minute, and 300 3D models per day.
 - **Accuracy:** threads are not modeled. Check critical dimensions against the manufacturer's drawing before production.
-- **Licensing:** you may use the models in commercial designs. Bulk downloading, republishing the library, and AI training are not allowed. See the [terms](https://parts.creallo.com/en/terms) and [privacy policy](https://parts.creallo.com/en/privacy).
+- **Data:** your AI app sends part searches, parts lists, and any request you choose to submit to the Creallo Parts server. We cannot see the rest of your conversation. See the [privacy policy](https://parts.creallo.com/en/privacy).
+- **Licensing:** you may use the models in commercial designs. Bulk downloading, republishing the library, and AI training are not allowed. See the [terms](https://parts.creallo.com/en/terms).
 
 ## About this repository
 
 This repository holds the plugin files only. The 3D models and the server code are not here. The plugin files are under the [MIT License](LICENSE), which does not cover the Creallo name and logo or the models in the library.
 
-Creallo Parts is run by [Creallo](https://creallo.com/en?utm_source=CrealloParts&utm_medium=webpage&utm_id=CrealloParts&utm_content=github), an on-demand manufacturing company in Korea. Questions and part requests: support@creallo.com
+Creallo Parts is run by [Creallo](https://creallo.com/en?utm_source=CrealloParts&utm_medium=webpage&utm_id=CrealloParts&utm_content=github), an on-demand manufacturing company in Korea.
+
+## Support
+
+Questions and part requests: support@creallo.com

@@ -1,6 +1,7 @@
 {
   "name": "creallo-parts",
-  "version": "1.0.0",
+  "displayName": "Creallo Parts",
+  "version": "1.0.1",
   "description": "Find standard mechanical parts by size and get STEP or STL models, assemblies, and BOMs.",
   "author": {
     "name": "Creallo",
@@ -19,5 +20,8 @@
     "aluminum-extrusion",
     "bom"
   ],
-  "privacyPolicyUrl": "https://parts.creallo.com/en/privacy"
+  "privacyPolicyUrl": "https://parts.creallo.com/en/privacy",
+  "termsOfServiceUrl": "https://parts.creallo.com/en/terms",
+  "documentationUrl": "https://parts.creallo.com/en/developers",
+  "supportUrl": "https://github.com/creallo/creallo-parts#support"
 }

@@ -1,6 +1,6 @@
 {
   "name": "creallo-parts",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Find standard mechanical parts by size and get STEP or STL models, assemblies, and BOMs.",
   "mcpServers": {
     "creallo-parts": { "type": "http", "url": "https://parts.creallo.com/mcp" }
