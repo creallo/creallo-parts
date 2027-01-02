@@ -6,7 +6,7 @@
 
 **Creallo Parts is a CAD MCP server for finding standard mechanical parts by name, part number, or size.** Ask Claude, Codex, Cursor, VS Code, or Gemini CLI to look up dimensions, download STEP or STL files, build a STEP assembly, and generate a bill of materials (BOM).
 
-The [Creallo Parts library](https://parts.creallo.com/en) has about 24,000 3D CAD models of standard mechanical and robotics parts. The MCP server and file downloads are free. You need a Creallo account to sign in.
+The [Creallo Parts library](https://parts.creallo.com/en) has 24,000+ 3D CAD models of standard mechanical and robotics parts. The MCP server and file downloads are free. You need a Creallo account to sign in.
 
 ## What you can ask
 

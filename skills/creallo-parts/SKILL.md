@@ -5,7 +5,7 @@ description: Find standard mechanical and robotics parts (bolts, nuts, bearings,
 
 # Creallo Parts
 
-A free library of about 24,000 3D models of standard parts, in Korean and English. Viewing is open to anyone. Tools and file downloads need a free Creallo account.
+A free library of 24,000+ 3D models of standard parts, in Korean and English. Viewing is open to anyone. Tools and file downloads need a free Creallo account.
 
 ## Connect
 - MCP (streamable HTTP, OAuth sign-in): `https://parts.creallo.com/mcp`
